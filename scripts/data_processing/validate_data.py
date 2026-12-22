@@ -12,11 +12,13 @@ Usage (from repository root):
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 import re
+import openpyxl
 import pandas as pd
 import yaml
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DATA_PROC = REPO_ROOT / "data" / "processed"
+DATA_AN = REPO_ROOT / "data" / "analysis"
 DATA_REG = REPO_ROOT / "data" / "source_register.csv"
 CONFIG_CAT = REPO_ROOT / "config" / "categories.yaml"
 LOG_OUT = REPO_ROOT / "logs" / "data_validation_log.csv"
@@ -122,6 +124,32 @@ def run_validation():
     add("QA-07", "official_statistics.csv", "reporting_period_separation",
         "WARNING", len(ver_stats), 0, "DOCUMENTED_GUARDRAIL",
         f"Partial-year flag distribution: {p_counts}. Partial-year 2026 metrics are never compared directly against full-year 2025.")
+
+    # 8. Analysis workbooks readability check
+    expected_wbs = [
+        "problem_landscape_matrix.xlsx",
+        "evidence_triangulation_matrix.xlsx",
+        "procedure_complexity_matrix.xlsx",
+        "mvp_prioritization_matrix.xlsx",
+        "research_to_design_traceability.xlsx",
+    ]
+    wb_errs = []
+    sheet_total = 0
+    for name in expected_wbs:
+        p = DATA_AN / name
+        if not p.exists():
+            wb_errs.append(f"Missing {name}")
+            continue
+        try:
+            wb = openpyxl.load_workbook(p, read_only=True)
+            sheet_total += len(wb.sheetnames)
+            wb.close()
+        except Exception as exc:
+            wb_errs.append(f"{name}: {exc}")
+    add("QA-08", "data/analysis/*.xlsx", "analysis_workbook_integrity",
+        "PASS" if not wb_errs else "FAIL", len(expected_wbs), len(wb_errs),
+        "PASSED" if not wb_errs else "FAILED",
+        f"All {len(expected_wbs)} analysis workbooks opened cleanly ({sheet_total} sheets total)." if not wb_errs else f"Errors: {wb_errs}")
 
     out_df = pd.DataFrame(checks)
     LOG_OUT.parent.mkdir(parents=True, exist_ok=True)
