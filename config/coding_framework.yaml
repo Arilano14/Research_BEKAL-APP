@@ -1,0 +1,86 @@
+# BEKAL Research - Qualitative Comment Coding Framework (Codebook)
+# Per Master Prompt Section 4.1 (A.6)
+# NOTE: All examples below are explicitly labeled as HYPOTHETICAL EXAMPLES for coder training only.
+
+schema_version: "1.0"
+created_at: "2026-12-22"
+multi_label_allowed: true
+pilot_coding_required: true
+pilot_coding_note: "Uji coding pada sebagian sampel data sebelum seluruh korpus diklasifikasikan untuk mengecek konsistensi definisi."
+
+primary_gap_codes:
+  - code: "K1"
+    label: "Awareness gap"
+    definition: "Komentator menunjukkan ketidaktahuan akan keberadaan hak, pilihan penyelesaian, layanan resmi, atau perlindungan yang tersedia."
+    inclusion_criteria:
+      - "Menyatakan baru tahu adanya hak, layanan, atau aturan tertentu."
+      - "Menanyakan apakah dirinya memiliki hak atau pilihan pada situasi yang dibahas."
+    exclusion_criteria:
+      - "Sudah mengetahui hak/layanan, tetapi bingung langkah teknisnya (gunakan K2)."
+      - "Hanya menyatakan pujian umum tanpa indikasi ketidaktahuan hak/pilihan (gunakan Opinion)."
+    hypothetical_example: "[CONTOH HIPOTETIS] 'Baru tahu ternyata pengurusan KTP hilang di Dukcapil tidak dipungut biaya.'"
+
+  - code: "K2"
+    label: "Procedural gap"
+    definition: "Komentator tidak mengetahui langkah awal, urutan tindakan, dokumen persyaratan, atau kanal/instansi tujuan untuk menyelesaikan masalah."
+    inclusion_criteria:
+      - "Menanyakan 'harus mulai dari mana', 'apa saja syaratnya', 'lapor ke mana', atau 'berapa lama prosesnya'."
+      - "Menunjukkan kebingungan atas urutan tahapan birokrasi atau pelaporan."
+    exclusion_criteria:
+      - "Bertanya khusus apakah aturan berlaku untuk kasus pribadi yang berbeda/khusus (gunakan K3)."
+    hypothetical_example: "[CONTOH HIPOTETIS] 'Kalau mau lapor penipuan transfer ke IASC dokumen apa saja yang harus disiapkan duluan?'"
+
+  - code: "K3"
+    label: "Applicability gap"
+    definition: "Komentator tidak mengetahui apakah ketentuan, hak, atau prosedur yang dijelaskan berlaku pada kondisi spesifik, pengecualian, atau wilayahnya."
+    inclusion_criteria:
+      - "Menyebut variabel khusus (misalnya lintas daerah, status kontrak, jenis kepesertaan, batas waktu terlewat) dan menanyakan apakah aturan tetap berlaku."
+    exclusion_criteria:
+      - "Pertanyaan prosedur umum tanpa syarat atau kondisi pembeda khusus (gunakan K2)."
+    hypothetical_example: "[CONTOH HIPOTETIS] 'Apakah aturan rujukan gawat darurat ini tetap berlaku kalau status BPJS mandiri sedang menunggak?'"
+
+  - code: "K4"
+    label: "Recovery/action gap"
+    definition: "Komentator menyatakan sudah atau sedang mengalami masalah nyata dan membutuhkan langkah lanjutan/pemulihan."
+    inclusion_criteria:
+      - "Menjelaskan kejadian yang sudah menimpa diri sendiri/keluarga dan menanyakan tindakan penyelamatan/lanjutan."
+      - "Menyatakan prosedur awal sudah dicoba namun buntu dan butuh eskalasi."
+    exclusion_criteria:
+      - "Hanya berbagi cerita masa lalu yang sudah selesai tanpa kebutuhan langkah lanjutan (gunakan Experience)."
+    hypothetical_example: "[CONTOH HIPOTETIS] 'Saya sudah terlanjur transfer ke penipu kemarin dan lapor bank tapi belum ada kabar, langkah selanjutnya apa?'"
+
+  - code: "K5"
+    label: "Verification gap"
+    definition: "Komentator ragu terhadap kebenaran klaim, meminta dasar hukum/sumber resmi, atau mempertanyakan apakah aturan masih berlaku."
+    inclusion_criteria:
+      - "Meminta nomor pasal, peraturan, tautan resmi, atau bukti sumber."
+      - "Menyatakan informasi berbeda dengan sumber lain atau mempertanyakan kebaruan aturan."
+    exclusion_criteria:
+      - "Koreksi tegas disertai informasi pembanding (kombinasikan dengan Correction/dispute)."
+    hypothetical_example: "[CONTOH HIPOTETIS] 'Ini dasar hukumnya Permendagri nomor berapa ya? Takutnya aturan lama.'"
+
+  - code: "K6"
+    label: "Trust/barrier gap"
+    definition: "Komentator mengungkapkan rasa takut, ragu, pesimis, atau hambatan praktis/psikologis untuk menghubungi atau melapor ke pihak berwenang."
+    inclusion_criteria:
+      - "Menyatakan takut dipersulit, takut biaya tidak resmi, pernah ditolak petugas, atau tidak percaya laporan akan ditindaklanjuti."
+    exclusion_criteria:
+      - "Hambatan murni karena tidak tahu alur (gunakan K2)."
+    hypothetical_example: "[CONTOH HIPOTETIS] 'Pernah coba lapor langsung tapi dipingpong antar loket, jadi malas mengurus lagi.'"
+
+secondary_comment_types:
+  - code: "Experience"
+    definition: "Berbagi pengalaman pribadi atau orang terdekat terkait situasi yang dibahas (baik selesai maupun belum)."
+    hypothetical_example: "[CONTOH HIPOTETIS] 'Bulan lalu saya urus akta lahir online lewat aplikasi daerah, 3 hari langsung jadi.'"
+  - code: "Correction/dispute"
+    definition: "Menyanggah, mengoreksi, atau mengklarifikasi bagian penjelasan kreator yang dianggap keliru, tidak lengkap, atau berbeda di praktik lapangan."
+    hypothetical_example: "[CONTOH HIPOTETIS] 'Di daerah saya tetap diminta surat kehilangan polisi asli, tidak bisa fotokopi saja.'"
+  - code: "Context"
+    definition: "Menambahkan informasi konteks tambahan seperti variasi daerah, jenis lembaga, atau syarat khusus."
+    hypothetical_example: "[CONTOH HIPOTETIS] 'Untuk rumah sakit swasta non-mitra ketentuannya khusus kondisi mengancam nyawa.'"
+  - code: "Information request"
+    definition: "Permintaan informasi faktual spesifik (nomor kontak, nama portal, biaya, jadwal, dokumen) atau permintaan topik video lanjutan."
+    hypothetical_example: "[CONTOH HIPOTETIS] 'Link resmi untuk pelaporan ke Kemendag apa ya?'"
+  - code: "Opinion"
+    definition: "Komentar evaluatif, dukungan, kritik umum, atau emosi yang tidak memuat pertanyaan prosedural atau bukti pengalaman konkret."
+    hypothetical_example: "[CONTOH HIPOTETIS] 'Konten seperti ini sangat membantu masyarakat awam.'"

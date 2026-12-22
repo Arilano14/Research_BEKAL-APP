@@ -1,0 +1,95 @@
+# BEKAL Research - Six Core Categories Configuration
+# Fixed per Master Prompt Section 1.2 (do not modify without evidence-based justification)
+
+schema_version: "1.0"
+product_name: "BEKAL"
+positioning: "Everyday Situational Action Guide"
+tagline: "#life-hack hidupnya orang WNI"
+effective_date: "2026-12-22"
+
+categories:
+  - id: "CAT-01"
+    name: "Administrasi"
+    slug: "administrasi"
+    scope: "Dokumen kependudukan, pencatatan sipil, layanan publik administratif, perubahan data, dan dokumen hilang."
+    candidate_subcategories:
+      - "KTP-el (baru, hilang, rusak, cetak/rekam)"
+      - "Kartu Keluarga (baru, pisah KK, perubahan data)"
+      - "Akta Pencatatan Sipil (kelahiran, kematian, perkawinan)"
+      - "Identitas Kependudukan Digital (IKD) & sinkronisasi NIK"
+      - "Pengaduan layanan publik & pungli"
+    mapped_primary_institutions:
+      - "Ditjen Dukcapil Kemendagri / Dinas Dukcapil Kab/Kota"
+      - "SP4N-LAPOR! (KemenPANRB, KSP, Ombudsman RI)"
+
+  - id: "CAT-02"
+    name: "Uang & Transaksi"
+    slug: "uang_dan_transaksi"
+    scope: "Transaksi keuangan perbankan, sistem pembayaran, pinjaman/fintech, penipuan transaksi keuangan, dan sengketa jasa keuangan."
+    candidate_subcategories:
+      - "Salah transfer & sengketa transaksi perbankan"
+      - "Penipuan transaksi keuangan (scam / IASC)"
+      - "Kartu ATM tertelan & kendala kanal perbankan"
+      - "QRIS, biaya tambahan, dan pembayaran digital"
+      - "Pinjaman online ilegal, investasi ilegal, & entitas keuangan ilegal (Satgas PASTI)"
+      - "Pengaduan PUJK berizin (APPK OJK)"
+    mapped_primary_institutions:
+      - "OJK (APPK / Kontak 157)"
+      - "Satgas PASTI (SIPASTI)"
+      - "Indonesia Anti-Scam Centre (IASC)"
+      - "Bank Indonesia (untuk ketentuan sistem pembayaran/QRIS pada tahap verifikasi prosedur)"
+
+  - id: "CAT-03"
+    name: "Kesehatan"
+    slug: "kesehatan"
+    scope: "Kepesertaan dan layanan JKN/BPJS Kesehatan, prosedur rujukan, layanan gawat darurat (IGD), hak pasien, serta pengaduan fasilitas kesehatan. Bukan untuk diagnosis medis."
+    safety_guardrail: "WAJIB memprioritaskan keselamatan jiwa pada kondisi darurat (arahkan ke IGD / PSC 119) dan tidak boleh menggantikan tenaga medis."
+    candidate_subcategories:
+      - "Kepesertaan, keaktifan, dan segmen JKN/BPJS Kesehatan"
+      - "Alur pelayanan berjenjang & prosedur rujukan (FKTP -> FKRTL)"
+      - "Pelayanan gawat darurat (IGD) & pengecualian rujukan"
+      - "Biaya rumah sakit, penjaminan manfaat, dan pengaduan layanan"
+    mapped_primary_institutions:
+      - "BPJS Kesehatan (Care Center 165, Mobile JKN, PANDAWA, BPJS SATU!)"
+      - "Kementerian Kesehatan RI (Halo Kemenkes 1500-567, PSC 119)"
+      - "DJSN (SISMONEV JKN - sumber pendukung)"
+
+  - id: "CAT-04"
+    name: "Pekerjaan"
+    slug: "pekerjaan"
+    scope: "Hubungan industrial, pemutusan hubungan kerja (PHK), upah dan hak pekerja, jaminan sosial ketenagakerjaan, kecelakaan kerja, serta penyelesaian perselisihan melalui mediasi."
+    candidate_subcategories:
+      - "Pemutusan Hubungan Kerja (PHK), pesangon, & klaim JKP"
+      - "Perselisihan hak & kepentingan (upah, THR, kontrak kerja)"
+      - "Penyelesaian perselisihan hubungan industrial (bipartit, mediasi mediator)"
+      - "Kecelakaan kerja & jaminan sosial ketenagakerjaan"
+    mapped_primary_institutions:
+      - "Kementerian Ketenagakerjaan RI (Satu Data Kemnaker, Dit. PPHI, Mediator HI)"
+      - "Dinas Ketenagakerjaan Provinsi / Kab/Kota"
+
+  - id: "CAT-05"
+    name: "Transportasi"
+    slug: "transportasi"
+    scope: "Keselamatan perjalanan, insiden/kecelakaan lalu lintas, prosedur pelaporan kepolisian, administrasi kendaraan relevan, layanan jalan tol, parkir, serta keluhan angkutan umum."
+    safety_guardrail: "Pada kondisi kecelakaan lalu lintas, prioritaskan keselamatan di TKP, pertolongan medis (119), dan pelaporan polisi (110)."
+    candidate_subcategories:
+      - "Penanganan awal & pelaporan kecelakaan lalu lintas"
+      - "Kehilangan kendaraan & laporan kepolisian"
+      - "Biaya parkir, layanan jalan tol, & hak pengguna jalan"
+      - "Keluhan dan keselamatan angkutan umum lintas moda"
+    mapped_primary_institutions:
+      - "Kementerian Perhubungan RI (PPID, HUBNET, Ditjen terkait)"
+      - "Korlantas Polri (Unit Laka Lantas, IRSMS, Call Center 110)"
+
+  - id: "CAT-06"
+    name: "Konsumen & Jasa"
+    slug: "konsumen_dan_jasa"
+    scope: "Sengketa transaksi barang dan jasa, belanja daring (PMSE/e-commerce), pengembalian dana (refund), garansi, layanan perjalanan/OTA, jasa pertunjukan, dan perumahan."
+    candidate_subcategories:
+      - "Transaksi belanja daring (PMSE): barang tidak sesuai, refund, keterlambatan"
+      - "Online Travel Agent (OTA) & jasa pertunjukan/tiket"
+      - "Garansi, cacat produk, dan komplain pelaku usaha"
+      - "Sengketa jasa perumahan & jasa komersial lainnya"
+    mapped_primary_institutions:
+      - "Kementerian Perdagangan RI — Ditjen PKTN (SIMPKTN, ODR, WA 0853-1111-1010)"
+      - "BPSK / LPKSM (pada tahap verifikasi prosedur regulasi UU Perlindungan Konsumen)"

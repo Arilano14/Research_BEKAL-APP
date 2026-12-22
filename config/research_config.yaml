@@ -1,0 +1,66 @@
+# BEKAL Research & Data Intelligence - Master Research Configuration
+
+project:
+  name: "BEKAL Research & Data Intelligence"
+  product: "BEKAL (#life-hack hidupnya orang WNI)"
+  positioning: "Everyday Situational Action Guide"
+  execution_cutoff_date: "2026-12-22"
+  timezone: "Asia/Jakarta (UTC+7)"
+  current_phase: "PHASE_1_SOURCE_AUDIT"
+
+target_user_hypotheses:
+  note: "Rentang usia adalah hipotesis rekrutmen operasional, bukan temuan empiris."
+  primary:
+    label: "Dewasa mandiri"
+    age_range: "18-35"
+  secondary:
+    label: "Pengelola kebutuhan pribadi/keluarga"
+    age_range: "36-55"
+
+source_validity_tiers:
+  A:
+    name: "Primary official source"
+    description: "Dokumen, dataset, peraturan, atau statistik langsung dari lembaga berwenang."
+  B:
+    name: "Official secondary source"
+    description: "Siaran pers, ringkasan, laporan kinerja, atau publikasi resmi."
+  C:
+    name: "Exploratory social source"
+    description: "Konten kreator dan komentar publik yang digunakan untuk menemukan pola isu (bukan otoritas hukum/prosedur)."
+  D:
+    name: "Primary research"
+    description: "Survei dan wawancara yang dikumpulkan oleh tim BEKAL."
+  E:
+    name: "Supporting source"
+    description: "Sumber pendukung untuk konteks, bukan bukti utama."
+
+freshness_rules:
+  required_date_fields:
+    - "publication_date"
+    - "data_coverage_period"
+    - "retrieval_date"
+  rules:
+    - "Jangan membandingkan data parsial tahun berjalan secara langsung dengan satu tahun penuh."
+    - "Tandai periode parsial 2026 secara eksplisit (mis. Jan-Nov 2026)."
+    - "Tanggal publikasi terbaru tidak otomatis berarti periode cakupan data lebih baru."
+
+epistemic_labels:
+  - "FACT"
+  - "OBSERVATION"
+  - "FINDING"
+  - "INTERPRETATION"
+  - "HYPOTHESIS"
+  - "RECOMMENDATION"
+
+sampling_targets:
+  youtube:
+    channel: "https://www.youtube.com/@hanifproduktif"
+    lookback_months: 12
+    target_videos: 12
+    ideal_per_category: 2
+    target_comments_per_video: 20
+    max_comments_total: 240
+    comment_selection_rule: "15 terbaru relevan + maksimal 5 tambahan yang mewakili pertanyaan/pengalaman belum terwakili; tanpa PII."
+  primary_research:
+    survey_target_n: "100-150 (purposive/quota sampling, non-representatif nasional)"
+    interview_target_n: "6-8 wawancara mendalam"

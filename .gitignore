@@ -1,0 +1,21 @@
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets & credentials (NEVER commit API keys or tokens)
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+client_secret*.json
+
+# Office / OS temporary files
+~$*.xlsx
+~$*.docx
+.DS_Store
+Thumbs.db
+desktop.ini
