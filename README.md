@@ -1,4 +1,4 @@
-# BEKAL — Everyday Situational Action Guide
+# BEKAL ##life-hack hidupnya orang WNI
 
 **Evidence-based UX research on everyday problem-solving and procedural understanding in Indonesia.**
 
