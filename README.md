@@ -107,6 +107,7 @@ Rincian lengkap dan tata kelola konten: [docs/limitations_and_governance.md](doc
 ├── assets/figures/       # 7 visualisasi final (5 tersemat di README, 2 pendukung laporan)
 ├── config/               # Taksonomi 6 kategori, codebook K1-K6, & konfigurasi riset
 ├── data/
+│   ├── README.md         # Panduan isi direktori data & kebijakan arsip mentah lokal
 │   ├── processed/        # Dataset statistik & prosedur resmi terverifikasi (CSV)
 │   ├── analysis/         # 5 matriks analisis terintegrasi (XLSX)
 │   ├── instruments/      # Instrumen survei, wawancara, bank skenario, & protokol manual

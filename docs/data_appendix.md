@@ -1,6 +1,6 @@
 # Data Appendix — Inventaris Dataset dan Panduan Membaca Berkas
 
-Lampiran ini memetakan seluruh dataset olahan, matriks analisis, instrumen riset, dan log audit yang dipublikasikan dalam repository BEKAL Research (cutoff verifikasi: `2026-12-22`). Definisi rinci tiap kolom tersedia di [data/data_dictionary.md](../data/data_dictionary.md).
+Lampiran ini memetakan seluruh dataset olahan, matriks analisis, instrumen riset, dan log audit yang dipublikasikan dalam repository BEKAL Research (cutoff verifikasi: `2026-12-22`). Ringkasan navigasi folder data tersedia di [data/README.md](../data/README.md) dan definisi rinci tiap kolom tersedia di [data/data_dictionary.md](../data/data_dictionary.md).
 
 ---
 
