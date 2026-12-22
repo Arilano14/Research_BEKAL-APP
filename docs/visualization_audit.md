@@ -25,14 +25,14 @@ Seluruh berkas PNG sebelum pembersihan (`10` gambar) maupun versi revisi final (
 
 Seluruh visualisasi final dihasilkan secara reproducible oleh [scripts/visualization/generate_figures.py](../scripts/visualization/generate_figures.py) dan telah diperiksa visual secara langsung (0 label terpotong, 0 tumpuk).
 
-| Berkas Final | Jenis Grafik | Sumber Data | Periode | Penempatan |
-| :--- | :--- | :--- | :--- | :--- |
-| `assets/figures/problem-landscape.png` | Matriks cakupan + horizontal stacked bar (2 panel) | `source_register.csv`, `official_procedure_registry.csv` | Cutoff `2026-12-22` | **KEEP_AND_EMBED (README & Laporan)** |
-| `assets/figures/official-evidence-overview.png` | Multi-panel horizontal bar (6 panel terpisah) | `official_statistics.csv` | Parsial 2026, Penuh 2025, Kumulatif 2024–2026 | **KEEP_AND_EMBED (README & Laporan)** |
-| `assets/figures/procedure-complexity.png` | Heatmap nilai mentah 7 dimensi + strip risiko & gate | `procedure_complexity_matrix.xlsx` | Cutoff `2026-12-22` | **KEEP_AND_EMBED (README & Laporan)** |
-| `assets/figures/evidence-triangulation.png` | Matriks triangulasi 10 isu × 5 pilar | `evidence_triangulation_matrix.xlsx` | Cutoff `2026-12-22` | **KEEP_AND_EMBED (README & Laporan)** |
-| `assets/figures/mvp-prioritization.png` | Matriks prioritas kualitatif multi-kriteria (tanpa skor semu) | `mvp_prioritization_matrix.xlsx` | Provisional `2026-12-22` | **KEEP_AND_EMBED (README & Laporan)** |
-| `assets/figures/research-to-design.png` | Diagram alur ketertelusuran `R2D-01..07` | `research_to_design_traceability.xlsx` | Cutoff `2026-12-22` | **KEEP_IN_REPORT (`docs/research_report.md`)** |
-| `assets/figures/source-freshness.png` | Lini masa periode cakupan, publikasi, & cutoff | `source_register.csv`, `official_statistics.csv` | `2022–2026` | **KEEP_IN_REPORT (`docs/methodology.md`)** |
+| Berkas Final | Resolusi & Ukuran | Jenis Grafik | Sumber Data | Periode | Penempatan |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `assets/figures/problem-landscape.png` | `3256×1496` (`336,4 KB`) | Matriks cakupan + horizontal stacked bar (2 panel) | `source_register.csv`, `official_procedure_registry.csv` | Cutoff `2026-12-22` | **KEEP_AND_EMBED (README & Laporan)** |
+| `assets/figures/official-evidence-overview.png` | `3564×2112` (`541,8 KB`) | Multi-panel horizontal bar (6 panel terpisah) | `official_statistics.csv` | Parsial 2026, Penuh 2025, Kumulatif 2024–2026 | **KEEP_AND_EMBED (README & Laporan)** |
+| `assets/figures/procedure-complexity.png` | `3388×1584` (`401,5 KB`) | Heatmap nilai mentah 7 dimensi + strip risiko & gate | `procedure_complexity_matrix.xlsx` | Cutoff `2026-12-22` | **KEEP_AND_EMBED (README & Laporan)** |
+| `assets/figures/evidence-triangulation.png` | `3080×1760` (`357,4 KB`) | Matriks triangulasi 10 isu × 5 pilar | `evidence_triangulation_matrix.xlsx` | Cutoff `2026-12-22` | **KEEP_AND_EMBED (README & Laporan)** |
+| `assets/figures/mvp-prioritization.png` | `3388×1738` (`561,0 KB`) | Matriks prioritas kualitatif multi-kriteria (tanpa skor semu) | `mvp_prioritization_matrix.xlsx` | Provisional `2026-12-22` | **KEEP_AND_EMBED (README & Laporan)** |
+| `assets/figures/research-to-design.png` | `3520×1980` (`677,5 KB`) | Diagram alur ketertelusuran `R2D-01..07` | `research_to_design_traceability.xlsx` | Cutoff `2026-12-22` | **KEEP_IN_REPORT (`docs/research_report.md`)** |
+| `assets/figures/source-freshness.png` | `3168×1628` (`329,9 KB`) | Lini masa periode cakupan, publikasi, & cutoff | `source_register.csv`, `official_statistics.csv` | `2022–2026` | **KEEP_IN_REPORT (`docs/methodology.md`)** |
 
 **Visualisasi yang sengaja tidak dibuat (`PENDING DATA`):** Grafik *User Understanding Gap* (`survei n = 0`), *YouTube Theme Distribution* (`K1–K6`, `komentar n = 0`), dan *Category × Theme Heatmap* tidak dibuat dalam bentuk placeholder atau data dummy.

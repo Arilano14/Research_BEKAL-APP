@@ -19,6 +19,7 @@ Usage (from repository root):
     python scripts/visualization/generate_figures.py
 """
 
+import argparse
 from datetime import date
 from pathlib import Path
 import matplotlib
@@ -867,17 +868,27 @@ def plot_source_freshness():
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Generate BEKAL Research publication figures.")
+    parser.add_argument(
+        "--only",
+        choices=["landscape", "official", "complexity", "triangulation", "mvp", "traceability", "freshness"],
+        help="Render only a single figure instead of all 7 figures.",
+    )
+    args = parser.parse_args()
+
     FIG_DIR.mkdir(parents=True, exist_ok=True)
-    figs = [
-        plot_problem_landscape(),
-        plot_official_overview(),
-        plot_procedure_complexity(),
-        plot_evidence_triangulation(),
-        plot_mvp_prioritization(),
-        plot_research_to_design(),
-        plot_source_freshness(),
-    ]
-    print(f"Generated {len(figs)} final publication figures in assets/figures/:")
+    builders = {
+        "landscape": plot_problem_landscape,
+        "official": plot_official_overview,
+        "complexity": plot_procedure_complexity,
+        "triangulation": plot_evidence_triangulation,
+        "mvp": plot_mvp_prioritization,
+        "traceability": plot_research_to_design,
+        "freshness": plot_source_freshness,
+    }
+    selected = [args.only] if args.only else list(builders.keys())
+    figs = [builders[k]() for k in selected]
+    print(f"Generated {len(figs)} publication figure(s) in assets/figures/:")
     for p in figs:
         print(f"  OK: {p.relative_to(REPO_ROOT)} ({p.stat().st_size:,} bytes)")
 
