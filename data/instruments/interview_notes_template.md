@@ -1,6 +1,6 @@
 # Template Catatan Wawancara Teranonimisasi (BEKAL)
 
-> Gunakan satu salinan blok ini per partisipan (`INT-01` s.d. `INT-08`), lalu ringkas baris terstrukturnya ke `03_processed_data/interview_notes_anonymized.csv`. Jangan menulis nama asli atau PII.
+> Gunakan satu salinan blok ini per partisipan (`INT-01` s.d. `INT-08`), lalu ringkas baris terstrukturnya ke `data/processed/interview_notes_anonymized.csv` (dibuat saat data terisi). Jangan menulis nama asli atau PII.
 
 ---
 
