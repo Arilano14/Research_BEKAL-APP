@@ -1,0 +1,8 @@
+check_id,checked_at_wib,dataset,check_name,severity,rows_inspected,issues_found,status,detail
+QA-01,2026-12-22T14:28:24+07:00,official_statistics.csv,missing_values_and_no_imputation,PASS,60,0,PASSED,Verified rows=53 (missing=0); explicit gap rows=7 (unexpectedly filled=0).
+QA-02,2026-12-22T14:28:24+07:00,all_csv_datasets,duplicate_primary_keys,PASS,95,0,PASSED,"Duplicates: stat_id=0, (issue_id,step)=0, source_id=0."
+QA-03,2026-12-22T14:28:24+07:00,official_statistics + procedure_registry,date_and_url_format,PASS,79,0,PASSED,"Bad ISO retrieval_date=0, non-https source_url=0."
+QA-04,2026-12-22T14:28:24+07:00,official_statistics + procedure_registry,category_taxonomy,PASS,79,0,PASSED,"Invalid categories: stats=[], procedures=[]."
+QA-05,2026-12-22T14:28:24+07:00,official_statistics.csv,arithmetic_crosschecks,PASS,5,0,PASSED,"5/5 arithmetic cross-checks passed (OJK APPK, Satgas PASTI, IASC, BPS Generations, Kemenhub 4-mode mean)."
+QA-06,2026-12-22T14:28:24+07:00,official_procedure_registry.csv,needs_expert_review_flag_audit,WARNING,19,3,DOCUMENTED_GUARDRAIL,"3 steps locked as NEEDS_EXPERT_REVIEW (['ISS-PEK-01', 'ISS-TRN-01']); excluded from final public guide claims."
+QA-07,2026-12-22T14:28:24+07:00,official_statistics.csv,reporting_period_separation,WARNING,53,0,DOCUMENTED_GUARDRAIL,"Partial-year flag distribution: {'Tidak (Tahun Penuh)': 26, 'Ya (Parsial 2026)': 18, 'Kumulatif Multi-Tahun': 9}. Partial-year 2026 metrics are never compared directly against full-year 2025."

@@ -5,7 +5,10 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Secrets & credentials (NEVER commit API keys or tokens)
+# Internal raw third-party documents (retained locally for audit; referenced via data/source_register.csv)
+internal_raw_data/
+
+# Secrets & credentials (never commit API keys or tokens)
 .env
 .env.*
 *.key
